@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saivishal Apuru — Data Engineering & Analytics Portfolio</title>
+<meta name="description" content="Saivishal Apuru — Data Analyst / Data Engineer. ETL pipelines, data quality, SQL, Python, Power BI, Microsoft Fabric, Amazon Redshift.">
+<style>
+  :root{
+    --bg:#0f172a; --panel:#1e293b; --panel2:#16213a; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --accent2:#34d399; --border:#334155;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px;text-align:center}
+  .avatar{width:92px;height:92px;border-radius:50%;margin:0 auto 18px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;color:#0f172a}
+  h1{font-size:2.2rem;letter-spacing:-.02em}
+  .role{color:var(--accent);font-size:1.1rem;font-weight:600;margin-top:4px}
+  .tagline{color:var(--muted);max-width:680px;margin:14px auto 0}
+  .links{margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .links a{color:var(--text);text-decoration:none;border:1px solid var(--border);background:var(--panel);padding:8px 16px;border-radius:999px;font-size:.92rem;transition:border-color .15s,transform .15s}
+  .links a:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px auto 0;max-width:760px}
+  .skills span{background:var(--panel2);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:4px 12px;font-size:.82rem}
+  h2{font-size:1.4rem;margin:48px 0 6px}
+  .sub{color:var(--muted);margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;padding-bottom:10px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:22px;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .card h3{font-size:1.08rem;line-height:1.35}
+  .card p{color:var(--muted);font-size:.93rem;margin:10px 0 14px;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+  .tags span{font-size:.72rem;font-weight:600;letter-spacing:.02em;color:var(--accent);background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.3);padding:2px 9px;border-radius:999px}
+  .card .actions{display:flex;gap:10px}
+  .btn{flex:1;text-align:center;text-decoration:none;font-size:.9rem;font-weight:600;padding:9px 0;border-radius:9px}
+  .btn.live{background:var(--accent);color:#0f172a}
+  .btn.live:hover{background:#7dd3fc}
+  .btn.code{border:1px solid var(--border);color:var(--text)}
+  .btn.code:hover{border-color:var(--accent)}
+  .certs{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:22px;margin-bottom:10px}
+  .certs ul{list-style:none}
+  .certs li{padding:5px 0;color:var(--muted);font-size:.95rem}
+  .certs li::before{content:"▸ ";color:var(--accent2);font-weight:700}
+  .certs strong{color:var(--text)}
+  footer{text-align:center;color:var(--muted);font-size:.88rem;padding:44px 0 54px}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="avatar">SA</div>
+    <h1>Saivishal Apuru</h1>
+    <div class="role">Data Analyst · Data Engineer · AI Engineering</div>
+    <p class="tagline">M.S. Computer Science (Florida Atlantic University, GPA 3.93) turning operational, academic, and business data into validated analytical datasets, dashboards, and reliable automation. Every project below is runnable end-to-end — open the live page, then read the code.</p>
+    <div class="links">
+      <a href="https://github.com/Saivishal21">GitHub</a>
+      <a href="https://www.linkedin.com/in/saivishal-apuru-a77071313">LinkedIn</a>
+      <a href="mailto:apurusaivishal@gmail.com">apurusaivishal@gmail.com</a>
+    </div>
+    <div class="skills">
+      <span>Python</span><span>SQL (T-SQL · MySQL · PostgreSQL)</span><span>ETL / ELT</span>
+      <span>Amazon Redshift</span><span>Microsoft Fabric</span><span>Power BI</span><span>SSRS</span>
+      <span>Data Quality &amp; Governance</span><span>REST APIs</span><span>Azure</span><span>AWS</span>
+      <span>pandas</span><span>Statistical Analysis</span><span>Workflow Automation</span>
+    </div>
+  </header>
+
+  <h2>Projects</h2>
+  <p class="sub">Four end-to-end data projects. Each has a live showcase page with real run results, plus full source code and tests.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Cloud Data Platform &amp; Analytics</h3>
+      <p>Cloud-oriented ETL/ELT workflow moving source data through ingestion, transformation, validation, and reporting into a star-schema warehouse. Config-driven source-to-target mappings, data-quality checks (completeness, validity, duplicates, consistency, reconciliation), analytical SQL with window functions, and a KPI dashboard.</p>
+      <div class="tags"><span>Python</span><span>SQL</span><span>Redshift patterns</span><span>ETL</span><span>Data Quality</span></div>
+      <div class="actions">
+        <a class="btn live" href="https://saivishal21.github.io/cloud-data-platform-analytics/">Live dashboard</a>
+        <a class="btn code" href="https://github.com/Saivishal21/cloud-data-platform-analytics">View code</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Source Onboarding &amp; Validation Pipeline</h3>
+      <p>Config-driven framework for onboarding structured and API-based sources into a centralized analytical environment: source attributes, field mappings, transformation rules, and a validation engine verifying schema conformity, completeness, data integrity, and transformation accuracy — with quarantined records and a source registry.</p>
+      <div class="tags"><span>Python</span><span>REST APIs</span><span>Validation</span><span>SQLite</span></div>
+      <div class="actions">
+        <a class="btn live" href="https://saivishal21.github.io/source-onboarding-validation-pipeline/">Live showcase</a>
+        <a class="btn code" href="https://github.com/Saivishal21/source-onboarding-validation-pipeline">View code</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Operational Data Integration &amp; Audit Workflow</h3>
+      <p>Multi-source workflow that collects, normalizes, validates, persists, and synchronizes operational findings to Jira — with audit structures tracking every integration attempt, failure, and retry. Data-quality validation, failure isolation, retry-safe idempotent processing, and sensitive-data redaction.</p>
+      <div class="tags"><span>Python</span><span>Jira REST API</span><span>Audit</span><span>Redaction</span></div>
+      <div class="actions">
+        <a class="btn live" href="https://saivishal21.github.io/operational-data-integration-audit/">Live showcase</a>
+        <a class="btn code" href="https://github.com/Saivishal21/operational-data-integration-audit">View code</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Database Modeling &amp; Administration Lab</h3>
+      <p>Relational (3NF) and analytical (star schema, SCD Type 2) schema design with stored procedures, functions, triggers, views, and validation routines. DBA practices: versioned migrations with checksum validation, indexing strategy, query optimization with before/after plans, integrity controls, backup/restore, and Redshift physical-design patterns.</p>
+      <div class="tags"><span>SQL</span><span>PostgreSQL</span><span>Redshift</span><span>Data Modeling</span><span>DBA</span></div>
+      <div class="actions">
+        <a class="btn live" href="https://saivishal21.github.io/database-modeling-admin-lab/">Live showcase</a>
+        <a class="btn code" href="https://github.com/Saivishal21/database-modeling-admin-lab">View code</a>
+      </div>
+    </div>
+  </div>
+
+  <h2>Certifications</h2>
+  <p class="sub">Verified credentials behind the projects above.</p>
+  <div class="certs">
+    <ul>
+      <li><strong>Microsoft Fabric Data Engineer Associate</strong> (DP-700)</li>
+      <li><strong>Microsoft Azure Database Developer Associate</strong> (DP-800)</li>
+      <li><strong>Microsoft Power BI Data Analyst Associate</strong> (DP-600)</li>
+      <li><strong>Google Advanced Data Analytics Professional</strong></li>
+      <li><strong>AWS Cloud Technical Essentials</strong></li>
+      <li><strong>LeetCode SQL 50</strong> — Advanced Query Optimization</li>
+    </ul>
+  </div>
+
+  <footer>
+    Saivishal Apuru · Delray Beach, Florida · <a href="mailto:apurusaivishal@gmail.com">apurusaivishal@gmail.com</a> · <a href="https://github.com/Saivishal21">github.com/Saivishal21</a>
+  </footer>
+</div>
+</body>
+</html>
